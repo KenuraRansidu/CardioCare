@@ -1,0 +1,428 @@
+feature,importance
+Were these doses missed consecutively or on different days?_Unknown,0.02204827910895966
+Were these doses missed consecutively or on different days?_Consecutively,0.02137623945512214
+"If Yes
+How often did you eat leafy greens (spinach, kale, etc.) this week?_5+ times",0.018733017741462306
+Portion Size Category_Not specified,0.017785058736719043
+Did you inform your healthcare doctor?,0.01672428562244693
+Valve Type_Mechanical Mitral,0.016509689146113053
+Did you notice any symptoms_Bleeding,0.01594206617286932
+Valve Type_Mechanical Aortic,0.015618743411432448
+Are you still taking it?,0.014551213773507099
+When did you make these changes?_Unknown,0.013431337643379641
+How often do you usually forget to take warfarin in a month?_More than 5 times,0.013393730397831123
+Have you started any new antibiotics medicines recommended by a doctor recently?,0.013285292939345774
+Who recommended the change?_Doctor,0.012881171515214479
+On which days did you consume them?_Twice a week,0.012853296384498458
+"Did you notice any symptoms_Muscle pain, Headache",0.012840385924189185
+Name of the medicine_Unknown,0.012823386078945826
+"If Yes
+What kind of change?_Unknown",0.01276469020550464
+"If Yes
+How often did you eat leafy greens (spinach, kale, etc.) this week?_Unknown",0.012754070804352645
+When did you make these changes?_6 months ago,0.012152591572471878
+Have you made any major dietary changes recently?,0.012090610790419716
+Missed Dose Frequency Category_Occasionally (3-5 times),0.011882748898313922
+"If Yes
+How often did you eat leafy greens (spinach, kale, etc.) this week?_3-4 times",0.011675223700812812
+Who recommended the change?_Unknown,0.011611666352549718
+Portion Size Category_Large (25g-60g),0.011556872123699274
+How often do you usually forget to take warfarin in a month?_1-2 times,0.011375037333608805
+When did you make these changes?_3 months ago,0.011272668366386742
+Did you notice any symptoms_Headache,0.011133676588997263
+Did you take any action after realizing the missed dose?_Skipped it,0.010963649554101316
+Who recommended it?_Unknown,0.010810910028366321
+Who recommended it?_Self,0.010778019981167505
+Who recommended it?_Pharmacist,0.010774644225224126
+Did you take any action after realizing the missed dose?_Unknown,0.010348637078465903
+Leafy Greens Consumption Category_Low (1-2 times),0.010271042981508953
+What was the reason for missing the dose?_Unknown,0.010122350855314696
+How often do you usually forget to take warfarin in a month?_3-5 times,0.010025808891970684
+Leafy Greens Consumption Category_Unknown,0.009821892118578028
+What was the reason for missing the dose?_Side effects,0.009765223148306992
+Portion Size Category_Unknown,0.009598052392522026
+Did you notice any symptoms_Muscle aches,0.009559161494828968
+What was the reason for missing the dose?_Busy schedule,0.009544521687048443
+Do you consume Vitamin K foods or not?,0.00951392396688918
+On which days did you consume them?_Unknown,0.009353264301523357
+How often do you usually forget to take warfarin in a month?_Less than 2 times,0.009230421824561397
+Leafy Greens Consumption Category_High (5+ times),0.00895900638066584
+Who recommended the change?_Self,0.00893827188286151
+Usual portion size:_8g-10g,0.00893790548852619
+"If Yes
+How often did you eat leafy greens (spinach, kale, etc.) this week?_1-2 times",0.00887107029420697
+Usual portion size:_Unknown,0.008870822194267387
+Missed Dose Frequency Category_Unknown,0.008747406782286155
+Who recommended it?_Doctor,0.008697649206477403
+"Did you notice any symptoms_Shivering, Muscle pain, Headache",0.008637052572024087
+"Did you notice any symptoms_Shivering, Headache",0.008615542662170158
+Name of the medicine_Domperidone,0.008567979822497039
+Did you take any action after realizing the missed dose?_Other,0.008291010054935145
+Did you take any action after realizing the missed dose?_Took extra dose,0.00818594121036137
+On which days did you consume them?_Regularly,0.008079290841996994
+How often do you usually forget to take warfarin in a month?_Unknown,0.008023321389741248
+Did you miss any warfarin doses this week?,0.0079996278056168
+Name of the medicine_Omeprazole,0.007959287889949622
+"If Yes
+What kind of change?_Reduced vitamin K foods",0.007863194160811922
+Who recommended the change?_Nutritionist,0.007672636925640868
+Did you take any action after realizing the missed dose?_Contacted doctor,0.0076610261113249
+Did you notice any symptoms_No Symptoms observed,0.0075867842906984255
+"If Yes ,
+How many extra doses?_Unknown",0.007551917849852995
+Missed Dose Frequency Category_Rarely (1-2 times),0.007499510812789555
+Were these doses missed consecutively or on different days?_Different Days,0.007464278336153846
+What was the reason for missing the dose?_Travelling,0.007282647636058052
+Usual portion size:_10g-15g,0.007276140823218277
+Did you take any extra doses by mistake?,0.007256637289453495
+When did you make these changes?_1 month ago,0.0072009427399744325
+Usual portion size:_40g-60g,0.0071997743323211245
+"If Yes ,
+How many extra doses?_2.0",0.007075136170893321
+On which days did you consume them?_Once a week,0.0070731217390313985
+Leafy Greens Consumption Category_Moderate (3-4 times),0.007015040928724326
+"If Yes
+What kind of change?_Started keto diet",0.006911143930657175
+On which days did you miss them?_Unknown,0.006888259905958783
+Portion Size Category_Medium (15g-25g),0.0068410505703873584
+Who recommended it?_Nutritionist,0.0068250053995252994
+On which days did you miss them?_Tuesday,0.006797242871432331
+On which days did you miss them?_Multiple days,0.006739055117103167
+"If Yes
+What kind of change?_Started vegetarian diet",0.006553521337300677
+Missed Dose Frequency Category_Frequently (>5 times),0.006489529216259436
+Did you notice any symptoms_Bruising,0.006462715672536894
+Who recommended it?_Family,0.006405159153137096
+"If Yes
+What kind of change?_Increased green leaves",0.006396213384978831
+Usual portion size:_20g-25g,0.0062204662419135075
+What was the reason for missing the dose?_Ran out of tablets,0.00615910561564557
+Who recommended the change?_Pharmacist,0.00600828970988363
+On which days did you consume them?_Daily,0.005960713917118002
+Did you notice any symptoms_Shivering,0.005954776001950178
+Portion Size Category_Small (8g-15g),0.00590704591446976
+Name of the medicine_Metronidazole,0.005858713785752236
+On which days did you miss them?_Thursday,0.005832689970624084
+What was the reason for missing the dose?_Forgot,0.005714796402864689
+On which days did you miss them?_Friday,0.0056508857851396725
+Usual portion size:_15g-20g,0.005563174733616371
+Name of the medicine_Cetirizine,0.005401674768165765
+When did you make these changes?_1 week ago,0.005359061869113844
+Name of the medicine_Amoxicillin,0.0052437321541255995
+On which days did you consume them?_Occasionally,0.005022292064558344
+Who recommended the change?_Family,0.004960646842303429
+Usual portion size:_25g-30g,0.004532724872838141
+On which days did you miss them?_Monday,0.00438649683668201
+"If Yes ,
+How many extra doses?_1.0",0.004199747182980248
+Did you notice any symptoms_Fever,0.00412456406930314
+Name of the medicine_Panadol,0.0038028161684910662
+Name of the medicine_Co-amoxiclav,0.0037906271530905125
+On which days did you miss them?_Sunday,0.0035809371067451403
+"If Yes
+What kind of change?_Increased protein intake",0.003544230012415876
+On which days did you miss them?_Saturday,0.0034955321920186475
+Name of the medicine_Amiodarone,0.0034852727251413543
+On which days did you miss them?_Weekend,0.0029887108747230027
+Name of the medicine_Verapamil,0.002689292149008697
+On which days did you miss them?_Wednesday,0.0026435343749777887
+Timestamp_2025-12-19 20:59:10.530126,0.0
+Timestamp_2025-05-14 07:59:37.042675,0.0
+Timestamp_2025-05-13 13:16:55.618115,0.0
+Timestamp_2025-05-12 09:55:37.449660,0.0
+Timestamp_2025-05-12 02:38:38.006892,0.0
+Timestamp_2025-05-10 19:45:27.174739,0.0
+Timestamp_2025-05-07 02:40:50.922878,0.0
+Timestamp_2025-05-05 23:33:38.549577,0.0
+Timestamp_2025-05-05 09:12:24.894787,0.0
+Timestamp_2025-05-04 20:16:45.195243,0.0
+Timestamp_2025-05-04 10:59:48.981188,0.0
+Timestamp_2025-05-04 10:09:00.774368,0.0
+Timestamp_2025-05-02 18:35:50.774814,0.0
+Timestamp_2025-05-02 05:03:16.397519,0.0
+Timestamp_2025-05-01 21:33:35.624377,0.0
+Timestamp_2025-12-18 22:55:43.550311,0.0
+Timestamp_2025-05-14 19:31:44.340677,0.0
+Timestamp_2025-04-27 23:26:59.882023,0.0
+Timestamp_2025-04-27 06:32:07.909637,0.0
+Timestamp_2025-04-25 17:54:10.531297,0.0
+Timestamp_2025-04-23 10:11:25.334640,0.0
+Timestamp_2025-04-22 12:04:21.218353,0.0
+Timestamp_2025-04-22 05:14:53.430720,0.0
+Timestamp_2025-04-21 16:09:12.356637,0.0
+Timestamp_2025-04-19 17:06:11.676909,0.0
+Timestamp_2025-05-01 15:35:27.442519,0.0
+Timestamp_2025-04-19 00:04:30.118370,0.0
+Timestamp_2025-04-16 06:21:26.326711,0.0
+Timestamp_2025-04-16 05:56:39.244026,0.0
+Timestamp_2025-04-15 05:59:47.914663,0.0
+Timestamp_2025-04-14 14:32:23.058132,0.0
+Timestamp_2025-12-24 06:30:04.139145,0.0
+Timestamp_2025-12-23 19:48:16.012800,0.0
+Timestamp_2025-12-21 09:14:13.897287,0.0
+Timestamp_2025-12-21 03:43:21.357943,0.0
+Timestamp_2025-04-19 09:16:35.900204,0.0
+Timestamp_2025-11-26 14:08:32.435604,0.0
+Timestamp_2025-11-25 19:42:57.876042,0.0
+Timestamp_2025-11-24 18:22:34.294739,0.0
+Timestamp_2025-11-22 17:25:13.450513,0.0
+Timestamp_2025-11-21 06:57:41.464971,0.0
+Timestamp_2025-11-20 02:24:35.416656,0.0
+Timestamp_2025-11-19 16:36:00.639966,0.0
+Timestamp_2025-11-18 16:15:17.701474,0.0
+Timestamp_2025-12-18 22:08:44.011901,0.0
+Timestamp_2025-11-15 03:10:17.117466,0.0
+Timestamp_2025-11-14 14:51:40.063648,0.0
+Timestamp_2025-11-12 20:34:34.645972,0.0
+Timestamp_2025-11-11 23:57:35.949178,0.0
+Timestamp_2025-11-11 20:59:56.408783,0.0
+Timestamp_2025-11-11 12:32:27.811414,0.0
+Timestamp_2025-11-11 02:27:06.780758,0.0
+Timestamp_2025-11-10 23:24:33.710929,0.0
+Timestamp_2025-11-10 17:29:00.386839,0.0
+Timestamp_2025-11-17 02:20:38.155539,0.0
+Timestamp_2025-04-28 23:49:32.035253,0.0
+Timestamp_2025-12-18 00:33:46.288086,0.0
+Timestamp_2025-12-16 11:21:43.114928,0.0
+Timestamp_2025-12-15 21:00:40.769238,0.0
+Timestamp_2025-12-14 13:07:22.909501,0.0
+Timestamp_2025-12-14 10:52:50.317776,0.0
+Timestamp_2025-12-13 18:48:19.669883,0.0
+Timestamp_2025-12-10 23:52:07.233159,0.0
+Timestamp_2025-11-26 16:19:36.760180,0.0
+Timestamp_2025-12-07 02:04:36.762886,0.0
+Timestamp_2025-12-06 18:45:36.855653,0.0
+Timestamp_2025-12-06 06:01:46.621748,0.0
+Timestamp_2025-12-01 12:03:36.589107,0.0
+Timestamp_2025-11-29 03:52:11.916602,0.0
+Timestamp_2025-11-28 03:24:23.487957,0.0
+Timestamp_2025-11-27 06:07:50.156465,0.0
+Timestamp_2025-11-27 02:23:22.474386,0.0
+Timestamp_2025-11-26 16:50:10.068804,0.0
+Timestamp_2025-12-08 07:18:45.296451,0.0
+Timestamp_2025-01-31 16:38:12.160263,0.0
+Timestamp_2025-01-29 05:53:49.717941,0.0
+Timestamp_2025-01-28 21:03:05.228182,0.0
+Timestamp_2025-01-28 17:04:18.704313,0.0
+Timestamp_2025-01-14 19:38:02.916057,0.0
+Timestamp_2025-01-16 01:48:00.432424,0.0
+Timestamp_2025-01-19 20:09:31.038817,0.0
+Timestamp_2024-12-29 12:11:50.913888,0.0
+Timestamp_2025-04-30 06:18:42.522084,0.0
+Timestamp_2025-01-02 04:48:45.491897,0.0
+Timestamp_2025-03-04 06:45:04.048050,0.0
+Timestamp_2025-03-19 00:43:00.872089,0.0
+Timestamp_2025-03-17 17:24:29.978166,0.0
+Timestamp_2025-03-17 15:03:40.009909,0.0
+Timestamp_2025-03-17 01:00:47.263550,0.0
+Timestamp_2025-03-16 15:02:52.866384,0.0
+Timestamp_2025-03-14 17:46:07.193079,0.0
+Timestamp_2024-12-31 11:29:47.089026,0.0
+Timestamp_2025-02-25 02:52:52.111496,0.0
+Timestamp_2025-02-22 12:39:25.615519,0.0
+Timestamp_2025-02-22 12:09:10.189630,0.0
+Timestamp_2025-02-22 00:17:54.151716,0.0
+Timestamp_2025-02-20 23:19:43.881946,0.0
+Timestamp_2025-02-17 14:26:17.226040,0.0
+Timestamp_2025-02-14 08:11:35.275617,0.0
+Timestamp_2025-02-14 07:40:36.109167,0.0
+Timestamp_2025-02-01 08:10:47.463298,0.0
+Timestamp_2025-02-12 14:02:06.776383,0.0
+Timestamp_2025-03-24 15:15:54.236290,0.0
+Timestamp_2025-03-22 22:31:12.594229,0.0
+Timestamp_2025-03-22 14:26:03.216881,0.0
+Timestamp_2025-03-22 11:40:53.727146,0.0
+Timestamp_2025-03-05 04:28:16.387629,0.0
+Timestamp_2025-01-19 18:23:30.580358,0.0
+Timestamp_2025-05-29 21:31:26.744638,0.0
+Timestamp_2025-02-01 08:29:16.699233,0.0
+Timestamp_2025-02-12 14:39:09.461859,0.0
+Timestamp_2025-05-24 20:58:22.051081,0.0
+Timestamp_2025-05-24 19:08:36.402349,0.0
+Timestamp_2025-05-24 17:47:47.572661,0.0
+Timestamp_2025-05-24 05:48:21.230533,0.0
+Timestamp_2025-01-12 23:43:41.842690,0.0
+Timestamp_2025-02-12 11:19:21.857150,0.0
+Timestamp_2025-02-09 04:15:08.496564,0.0
+Timestamp_2025-02-08 22:25:41.084216,0.0
+Timestamp_2025-03-13 13:29:14.836507,0.0
+Timestamp_2025-02-07 01:03:22.675885,0.0
+Timestamp_2025-02-04 23:40:56.591380,0.0
+Timestamp_2025-03-29 08:35:55.988210,0.0
+Timestamp_2025-03-28 16:58:17.870813,0.0
+Timestamp_2025-03-27 16:48:07.097716,0.0
+Timestamp_2025-03-27 12:52:14.259535,0.0
+Timestamp_2025-03-26 23:15:10.484714,0.0
+Timestamp_2025-03-26 20:22:19.274267,0.0
+Timestamp_2025-02-03 13:52:46.339162,0.0
+Timestamp_2025-02-07 15:38:39.205047,0.0
+Timestamp_2025-03-13 05:43:57.351936,0.0
+Timestamp_2025-03-11 20:43:41.419029,0.0
+Timestamp_2025-03-10 13:55:16.658501,0.0
+Timestamp_2025-03-05 13:36:25.743963,0.0
+Timestamp_2025-04-13 09:31:01.094423,0.0
+Timestamp_2025-04-12 01:02:02.143693,0.0
+Timestamp_2025-04-10 09:27:42.566176,0.0
+Timestamp_2025-04-07 08:09:49.476719,0.0
+Timestamp_2025-05-26 15:30:15.478975,0.0
+Timestamp_2025-04-06 01:43:19.272804,0.0
+Timestamp_2025-04-05 02:06:10.810883,0.0
+Timestamp_2025-04-01 13:34:43.909004,0.0
+Timestamp_2025-03-31 16:39:10.381574,0.0
+Timestamp_2025-03-31 02:25:55.325346,0.0
+Timestamp_2025-05-28 17:36:23.035087,0.0
+Timestamp_2025-05-28 11:03:42.256092,0.0
+Timestamp_2025-05-28 08:24:41.509172,0.0
+Timestamp_2025-05-28 07:11:39.725272,0.0
+Timestamp_2025-04-06 15:36:46.347617,0.0
+Timestamp_2025-07-01 04:18:02.301602,0.0
+Timestamp_2025-06-29 00:26:03.415712,0.0
+Timestamp_2025-06-28 00:11:55.150210,0.0
+Timestamp_2025-06-27 03:36:32.223072,0.0
+Timestamp_2025-06-22 23:37:33.472161,0.0
+Timestamp_2025-06-22 16:37:06.473962,0.0
+Timestamp_2025-06-22 12:36:02.634487,0.0
+Timestamp_2025-06-20 22:37:11.461023,0.0
+Timestamp_2025-11-09 15:28:20.124473,0.0
+Timestamp_2025-06-17 00:18:22.368422,0.0
+Timestamp_2025-06-15 11:29:16.228808,0.0
+Timestamp_2025-06-12 14:55:58.950814,0.0
+Timestamp_2025-06-12 13:34:13.694668,0.0
+Timestamp_2025-06-12 12:21:03.270782,0.0
+Timestamp_2025-06-12 11:37:51.777407,0.0
+Timestamp_2025-06-11 07:42:28.761265,0.0
+Timestamp_2025-06-10 10:11:31.725686,0.0
+Timestamp_2025-06-17 15:26:21.965641,0.0
+Timestamp_2025-07-24 05:36:15.594223,0.0
+Timestamp_2025-07-24 00:49:27.836726,0.0
+Timestamp_2025-07-23 18:46:36.011991,0.0
+Timestamp_2025-07-22 15:55:33.351709,0.0
+Timestamp_2025-07-21 07:14:01.692094,0.0
+Timestamp_2025-07-20 22:54:20.744321,0.0
+Timestamp_2025-07-17 13:09:26.724042,0.0
+Timestamp_2025-07-16 13:22:33.561671,0.0
+Timestamp_2025-07-01 18:32:20.407247,0.0
+Timestamp_2025-07-16 00:24:43.124052,0.0
+Timestamp_2025-07-15 12:36:24.338083,0.0
+Timestamp_2025-07-14 17:36:09.342707,0.0
+Timestamp_2025-07-12 05:40:46.044235,0.0
+Timestamp_2025-07-08 11:18:13.996470,0.0
+Timestamp_2025-07-08 01:05:04.056904,0.0
+Timestamp_2025-07-07 20:11:20.665320,0.0
+Timestamp_2025-07-07 10:42:06.899398,0.0
+Timestamp_2025-07-02 14:50:13.546428,0.0
+Timestamp_2025-07-16 04:15:17.675933,0.0
+Timestamp_2025-01-20 11:04:32.678998,0.0
+Timestamp_2025-01-20 08:05:41.570557,0.0
+Timestamp_2025-01-20 03:42:33.283091,0.0
+Timestamp_2025-02-03 04:19:43.930063,0.0
+Timestamp_2025-02-28 12:52:40.985967,0.0
+Timestamp_2025-02-28 03:09:06.172359,0.0
+Timestamp_2025-01-10 18:41:40.654858,0.0
+Timestamp_2025-01-07 11:58:43.139116,0.0
+Timestamp_2025-06-09 21:38:38.925573,0.0
+Timestamp_2025-01-17 03:22:49.587080,0.0
+Timestamp_2025-05-22 13:29:55.764491,0.0
+Timestamp_2025-01-02 09:35:08.201158,0.0
+Timestamp_2025-02-27 06:11:42.368609,0.0
+Timestamp_2025-01-11 17:09:47.607488,0.0
+Timestamp_2025-06-01 23:49:51.823532,0.0
+Timestamp_2025-03-22 01:48:46.462806,0.0
+Timestamp_2025-01-03 09:57:01.048225,0.0
+Timestamp_2025-02-04 04:55:10.671697,0.0
+Timestamp_2025-01-04 02:52:54.834306,0.0
+Timestamp_2025-06-09 15:58:29.924374,0.0
+Timestamp_2025-06-09 14:23:42.995497,0.0
+Timestamp_2025-06-06 23:10:01.363625,0.0
+Timestamp_2025-06-04 23:53:08.247507,0.0
+Timestamp_2025-06-03 04:48:23.539995,0.0
+Timestamp_2025-06-02 08:28:11.599166,0.0
+Timestamp_2025-06-02 01:40:41.095071,0.0
+Timestamp_2025-03-05 02:08:20.673540,0.0
+Timestamp_2025-01-22 17:29:26.056837,0.0
+Timestamp_2025-05-18 14:35:35.537333,0.0
+Timestamp_2025-05-16 22:58:22.093624,0.0
+Timestamp_2025-05-15 23:37:17.337960,0.0
+Timestamp_2025-05-15 19:32:07.403906,0.0
+Timestamp_2025-02-02 03:43:01.253690,0.0
+Timestamp_2025-01-24 04:23:25.234153,0.0
+Timestamp_2025-01-23 22:42:25.135215,0.0
+Timestamp_2025-01-23 20:50:20.509763,0.0
+Timestamp_2025-01-23 00:10:05.289340,0.0
+Timestamp_2025-05-19 00:39:22.252249,0.0
+Timestamp_2025-10-19 05:37:54.267403,0.0
+Timestamp_2025-10-18 12:55:53.595990,0.0
+Timestamp_2025-10-17 08:07:56.112235,0.0
+Timestamp_2025-10-17 03:44:55.287748,0.0
+Timestamp_2025-10-16 05:46:27.830307,0.0
+Timestamp_2025-10-16 02:08:41.845091,0.0
+Timestamp_2025-10-12 08:08:15.781177,0.0
+Timestamp_2025-10-11 16:55:27.012439,0.0
+Timestamp_2025-07-24 05:45:45.972370,0.0
+Timestamp_2025-10-11 01:42:03.209612,0.0
+Timestamp_2025-10-10 07:09:47.718596,0.0
+Timestamp_2025-10-07 14:47:38.391774,0.0
+Timestamp_2025-10-06 06:48:21.107175,0.0
+Timestamp_2025-10-03 23:04:35.987584,0.0
+Timestamp_2025-10-03 01:35:31.954578,0.0
+Timestamp_2025-09-29 00:20:15.823824,0.0
+Timestamp_2025-09-27 15:52:57.723092,0.0
+Timestamp_2025-09-26 15:02:05.058896,0.0
+Timestamp_2025-10-11 06:59:39.477092,0.0
+Timestamp_2025-11-09 02:16:14.388848,0.0
+Timestamp_2025-11-07 10:03:38.672465,0.0
+Timestamp_2025-11-07 07:10:26.509231,0.0
+Timestamp_2025-11-04 22:07:54.686516,0.0
+Timestamp_2025-11-04 21:23:34.945497,0.0
+Timestamp_2025-11-03 21:49:08.005433,0.0
+Timestamp_2025-11-02 00:36:18.492198,0.0
+Timestamp_2025-11-01 05:50:11.576680,0.0
+Timestamp_2025-10-22 02:07:45.471228,0.0
+Timestamp_2025-10-30 23:00:03.404684,0.0
+Timestamp_2025-10-30 13:02:59.664000,0.0
+Timestamp_2025-10-30 00:18:55.926314,0.0
+Timestamp_2025-10-27 15:43:30.502290,0.0
+Timestamp_2025-10-27 03:48:42.232518,0.0
+Timestamp_2025-10-26 16:16:56.564032,0.0
+Timestamp_2025-10-24 18:15:37.623398,0.0
+Timestamp_2025-10-22 14:44:19.733723,0.0
+Timestamp_2025-10-22 11:45:41.830605,0.0
+Timestamp_2025-10-31 04:27:41.613805,0.0
+Timestamp_2025-08-27 23:36:20.605526,0.0
+Timestamp_2025-08-21 21:25:19.475575,0.0
+Timestamp_2025-08-21 15:39:54.805819,0.0
+Timestamp_2025-08-20 20:17:49.815451,0.0
+Timestamp_2025-08-17 17:24:19.669986,0.0
+Timestamp_2025-08-17 09:36:22.811801,0.0
+Timestamp_2025-08-17 04:39:17.288586,0.0
+Timestamp_2025-08-17 01:48:41.200386,0.0
+Timestamp_2025-09-24 05:43:18.640774,0.0
+Timestamp_2025-08-13 17:59:37.607275,0.0
+Timestamp_2025-08-08 04:45:51.297027,0.0
+Timestamp_2025-08-08 02:36:23.125200,0.0
+Timestamp_2025-08-07 12:44:54.501476,0.0
+Timestamp_2025-08-05 20:20:55.290334,0.0
+Timestamp_2025-08-03 14:56:09.036332,0.0
+Timestamp_2025-08-01 20:47:34.848097,0.0
+Timestamp_2025-07-31 07:38:51.369435,0.0
+Timestamp_2025-07-25 07:06:03.411987,0.0
+Timestamp_2025-08-14 10:17:56.625113,0.0
+Timestamp_2025-09-22 16:17:25.232881,0.0
+Timestamp_2025-09-21 00:48:39.646915,0.0
+Timestamp_2025-09-18 16:43:31.802930,0.0
+Timestamp_2025-09-18 09:28:25.927358,0.0
+Timestamp_2025-09-16 11:43:36.461999,0.0
+Timestamp_2025-09-15 20:35:17.131250,0.0
+Timestamp_2025-09-13 19:54:25.128725,0.0
+Timestamp_2025-09-12 22:58:08.924998,0.0
+Timestamp_2025-08-30 11:35:24.452825,0.0
+Timestamp_2025-09-11 17:33:48.271222,0.0
+Timestamp_2025-09-10 07:12:53.261824,0.0
+Timestamp_2025-09-07 17:48:46.723378,0.0
+Timestamp_2025-09-07 04:48:16.303507,0.0
+Timestamp_2025-09-06 19:18:44.960997,0.0
+Timestamp_2025-09-05 23:30:17.759782,0.0
+Timestamp_2025-09-03 18:54:51.407290,0.0
+Timestamp_2025-09-02 20:14:43.216773,0.0
+Timestamp_2025-09-01 16:25:22.856934,0.0
+Timestamp_2025-09-12 15:40:54.825386,0.0

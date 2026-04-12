@@ -1,0 +1,117 @@
+{
+    "info": {
+      "name": "INR Prediction API",
+      "_postman_id": "inr-prediction-api-collection",
+      "description": "Postman collection for INR Prediction API automated test cases",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+      {
+        "name": "Health Check",
+        "request": {
+          "method": "GET",
+          "header": [],
+          "url": {
+            "raw": "http://localhost:6000/health",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "6000",
+            "path": ["health"]
+          }
+        },
+        "response": []
+      },
+      {
+        "name": "Model Information",
+        "request": {
+          "method": "GET",
+          "header": [],
+          "url": {
+            "raw": "http://localhost:6000/model-info",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "6000",
+            "path": ["model-info"]
+          }
+        },
+        "response": []
+      },
+      {
+        "name": "Predict - Persistently Low INR",
+        "request": {
+          "method": "POST",
+          "header": [{"key": "Content-Type", "value": "application/json"}],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"Valve Type\": \"Mechanical Aortic\",\n  \"Standard Range\": \"2.0-3.0\",\n  \"Missed Dose Frequency Category\": \"nan\",\n  \"What was the reason for missing the dose?\": \"nan\",\n  \"Did you take any action after realizing the missed dose?\": \"nan\",\n  \"Did you take any extra doses by mistake?\": \"No\",\n  \"Did you notice any symptoms\": \"Shivering\",\n  \"Do you consume Vitamin K foods or not?\": \"Yes\",\n  \"Leafy Greens Consumption Category\": \"High (5+ times)\",\n  \"Portion Size Category\": \"Large (25g-60g)\",\n  \"Have you made any major dietary changes recently?\": \"Yes\",\n  \"Have you started any new antibiotics medicines recommended by a doctor recently?\": \"No\",\n  \"Name of the medicine\": \"nan\",\n  \"Who recommended it?\": \"nan\",\n  \"Are you still taking it?\": \"nan\"\n}"
+          },
+          "url": {
+            "raw": "http://localhost:6000/predict",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "6000",
+            "path": ["predict"]
+          }
+        },
+        "response": []
+      },
+      {
+        "name": "Predict - Out of Range Decreased",
+        "request": {
+          "method": "POST",
+          "header": [{"key": "Content-Type", "value": "application/json"}],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"Valve Type\": \"Mechanical Mitral\",\n  \"Standard Range\": \"2.5-3.5\",\n  \"Missed Dose Frequency Category\": \"Rarely (1-2 times)\",\n  \"What was the reason for missing the dose?\": \"Busy schedule\",\n  \"Did you take any action after realizing the missed dose?\": \"Took extra dose\",\n  \"Did you take any extra doses by mistake?\": \"No\",\n  \"Did you notice any symptoms\": \"Shivering, Muscle pain, Headache\",\n  \"Do you consume Vitamin K foods or not?\": \"Yes\",\n  \"Leafy Greens Consumption Category\": \"None\",\n  \"Portion Size Category\": \"Small (8g-15g)\",\n  \"Have you made any major dietary changes recently?\": \"No\",\n  \"Have you started any new antibiotics medicines recommended by a doctor recently?\": \"Yes\",\n  \"Name of the medicine\": \"Cetirizine\",\n  \"Who recommended it?\": \"Doctor\",\n  \"Are you still taking it?\": \"No\"\n}"
+          },
+          "url": {
+            "raw": "http://localhost:6000/predict",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "6000",
+            "path": ["predict"]
+          }
+        },
+        "response": []
+      },
+      {
+        "name": "Predict - Same In Range Increased",
+        "request": {
+          "method": "POST",
+          "header": [{"key": "Content-Type", "value": "application/json"}],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"Valve Type\": \"Mechanical Mitral\",\n  \"Standard Range\": \"2.5-3.5\",\n  \"Missed Dose Frequency Category\": \"nan\",\n  \"What was the reason for missing the dose?\": \"nan\",\n  \"Did you take any action after realizing the missed dose?\": \"nan\",\n  \"Did you take any extra doses by mistake?\": \"Yes\",\n  \"Did you notice any symptoms\": \"Muscle aches\",\n  \"Do you consume Vitamin K foods or not?\": \"Yes\",\n  \"Leafy Greens Consumption Category\": \"Moderate (3-4 times)\",\n  \"Portion Size Category\": \"Large (25g-60g)\",\n  \"Have you made any major dietary changes recently?\": \"No\",\n  \"Have you started any new antibiotics medicines recommended by a doctor recently?\": \"No\",\n  \"Name of the medicine\": \"nan\",\n  \"Who recommended it?\": \"nan\",\n  \"Are you still taking it?\": \"nan\"\n}"
+          },
+          "url": {
+            "raw": "http://localhost:6000/predict",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "6000",
+            "path": ["predict"]
+          }
+        },
+        "response": []
+      },
+      {
+        "name": "Predict - Error Handling (Incomplete Input)",
+        "request": {
+          "method": "POST",
+          "header": [{"key": "Content-Type", "value": "application/json"}],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"Valve Type\": \"Mechanical Aortic\",\n  \"Standard Range\": \"2.0-3.0\"\n}"
+          },
+          "url": {
+            "raw": "http://localhost:6000/predict",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "6000",
+            "path": ["predict"]
+          }
+        },
+        "response": []
+      }
+    ]
+  }
+  
