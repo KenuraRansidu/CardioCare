@@ -1,0 +1,137 @@
+{
+    "info": {
+      "name": "Warfarin API",
+      "_postman_id": "warfarin-api-collection",
+      "description": "Postman collection for testing Warfarin dosage prediction API",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+      {
+        "name": "Health Check",
+        "request": {
+          "method": "GET",
+          "header": [],
+          "url": {
+            "raw": "http://localhost:5000/health",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "5000",
+            "path": ["health"]
+          }
+        },
+        "response": []
+      },
+      {
+        "name": "Model Info",
+        "request": {
+          "method": "GET",
+          "header": [],
+          "url": {
+            "raw": "http://localhost:5000/model_info",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "5000",
+            "path": ["model_info"]
+          }
+        },
+        "response": []
+      },
+      {
+        "name": "Single Prediction - INR Below Range",
+        "request": {
+          "method": "POST",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"age\": 60,\n  \"gender\": \"Female\",\n  \"valve_position\": \"Mechanical Aortic\",\n  \"current_dose\": 5.5,\n  \"current_inr\": 1.8,\n  \"target_inr_min\": 2.0,\n  \"target_inr_max\": 3.0\n}"
+          },
+          "url": {
+            "raw": "http://localhost:5000/predict",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "5000",
+            "path": ["predict"]
+          }
+        },
+        "response": []
+      },
+      {
+        "name": "Single Prediction - INR Above Range",
+        "request": {
+          "method": "POST",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"age\": 47,\n  \"gender\": \"Men\",\n  \"valve_position\": \"Mechanical Mitral\",\n  \"current_dose\": 4.0,\n  \"current_inr\": 3.91,\n  \"target_inr_min\": 2.5,\n  \"target_inr_max\": 3.5\n}"
+          },
+          "url": {
+            "raw": "http://localhost:5000/predict",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "5000",
+            "path": ["predict"]
+          }
+        },
+        "response": []
+      },
+      {
+        "name": "Single Prediction - INR In Range",
+        "request": {
+          "method": "POST",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"age\": 69,\n  \"gender\": \"Female\",\n  \"valve_position\": \"Mechanical Aortic\",\n  \"current_dose\": 3.5,\n  \"current_inr\": 2.2,\n  \"target_inr_min\": 2.0,\n  \"target_inr_max\": 3.0\n}"
+          },
+          "url": {
+            "raw": "http://localhost:5000/predict",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "5000",
+            "path": ["predict"]
+          }
+        },
+        "response": []
+      },
+      {
+        "name": "Batch Prediction",
+        "request": {
+          "method": "POST",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"patients\": [\n    {\n      \"patient_id\": \"P001\",\n      \"age\": 60,\n      \"gender\": \"Female\",\n      \"valve_position\": \"Mechanical Aortic\",\n      \"current_dose\": 5.5,\n      \"current_inr\": 2.95,\n      \"target_inr_min\": 2.0,\n      \"target_inr_max\": 3.0\n    },\n    {\n      \"patient_id\": \"P002\",\n      \"age\": 47,\n      \"gender\": \"Men\",\n      \"valve_position\": \"Mechanical Mitral\",\n      \"current_dose\": 4.0,\n      \"current_inr\": 2.63,\n      \"target_inr_min\": 2.5,\n      \"target_inr_max\": 3.5\n    }\n  ]\n}"
+          },
+          "url": {
+            "raw": "http://localhost:5000/batch_predict",
+            "protocol": "http",
+            "host": ["localhost"],
+            "port": "5000",
+            "path": ["batch_predict"]
+          }
+        },
+        "response": []
+      }
+    ]
+  }
+  
