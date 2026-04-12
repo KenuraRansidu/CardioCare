@@ -1,0 +1,157 @@
+{
+    "info": {
+      "name": "INR Impact Behavior API Tests",
+      "description": "Test collection for /impact-behavior endpoint with multiple clinical scenarios",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+      {
+        "name": "CASE_01 - Persistently Low",
+        "request": {
+          "method": "POST",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"inr_status\": 1,\n  \"behaviors\": {\n    \"Did you miss any warfarin doses this week?\": \"No\",\n    \"Do you consume Vitamin K foods or not?\": \"Yes\",\n    \"Leafy Greens Consumption Category\": \"High (5+ times)\",\n    \"Portion Size Category\": \"Large (25g-60g)\",\n    \"Have you started any new antibiotics medicines recommended by a doctor recently?\": \"No\"\n  }\n}"
+          },
+          "url": {
+            "raw": "http://127.0.0.1:8090/impact-behavior",
+            "protocol": "http",
+            "host": ["127", "0", "0", "1"],
+            "port": "8090",
+            "path": ["impact-behavior"]
+          },
+          "description": "Tests persistently low INR status with high Vitamin K consumption"
+        },
+        "response": []
+      },
+      {
+        "name": "CASE_02 - Out of Range Decreased",
+        "request": {
+          "method": "POST",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"inr_status\": 1,\n  \"behaviors\": {\n    \"Did you miss any warfarin doses this week?\": \"Yes\",\n    \"What was the reason for missing the dose?\": \"Busy schedule\",\n    \"Missed Dose Frequency Category\": \"Rarely (1-2 times)\",\n    \"Did you take any extra doses by mistake?\": \"No\",\n    \"Have you started any new antibiotics medicines recommended by a doctor recently?\": \"Yes\"\n  }\n}"
+          },
+          "url": {
+            "raw": "http://127.0.0.1:8090/impact-behavior",
+            "protocol": "http",
+            "host": ["127", "0", "0", "1"],
+            "port": "8090",
+            "path": ["impact-behavior"]
+          },
+          "description": "Tests decreased INR with missed doses and new antibiotics"
+        },
+        "response": []
+      },
+      {
+        "name": "CASE_03 - Out of Range Increased",
+        "request": {
+          "method": "POST",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"inr_status\": 1,\n  \"behaviors\": {\n    \"Did you miss any warfarin doses this week?\": \"Yes\",\n    \"Missed Dose Frequency Category\": \"Frequently (>5 times)\",\n    \"Were these doses missed consecutively or on different days?\": \"Consecutively\",\n    \"Did you take any action after realizing the missed dose?\": \"Took extra dose\",\n    \"Do you consume Vitamin K foods or not?\": \"Yes\",\n    \"Leafy Greens Consumption Category\": \"Low (1-2 times)\"\n  }\n}"
+          },
+          "url": {
+            "raw": "http://127.0.0.1:8090/impact-behavior",
+            "protocol": "http",
+            "host": ["127", "0", "0", "1"],
+            "port": "8090",
+            "path": ["impact-behavior"]
+          },
+          "description": "Tests increased INR with frequent missed doses and extra dose compensation"
+        },
+        "response": []
+      },
+      {
+        "name": "CASE_04 - Persistently High",
+        "request": {
+          "method": "POST",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"inr_status\": 1,\n  \"behaviors\": {\n    \"Did you miss any warfarin doses this week?\": \"No\",\n    \"Did you take any extra doses by mistake?\": \"Yes\",\n    \"Do you consume Vitamin K foods or not?\": \"No\",\n    \"Have you made any major dietary changes recently?\": \"No\",\n    \"Have you started any new antibiotics medicines recommended by a doctor recently?\": \"No\"\n  }\n}"
+          },
+          "url": {
+            "raw": "http://127.0.0.1:8090/impact-behavior",
+            "protocol": "http",
+            "host": ["127", "0", "0", "1"],
+            "port": "8090",
+            "path": ["impact-behavior"]
+          },
+          "description": "Tests persistently high INR with extra doses taken by mistake"
+        },
+        "response": []
+      },
+      {
+        "name": "CASE_05 - Improved to Range",
+        "request": {
+          "method": "POST",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            }
+          ],
+          "body": {
+            "mode": "raw",
+            "raw": "{\n  \"inr_status\": 0,\n  \"behaviors\": {\n    \"Did you miss any warfarin doses this week?\": \"No\",\n    \"Did you take any extra doses by mistake?\": \"No\",\n    \"Do you consume Vitamin K foods or not?\": \"Yes\",\n    \"Leafy Greens Consumption Category\": \"Moderate (3-4 times)\",\n    \"Have you started any new antibiotics medicines recommended by a doctor recently?\": \"No\"\n  }\n}"
+          },
+          "url": {
+            "raw": "http://127.0.0.1:8090/impact-behavior",
+            "protocol": "http",
+            "host": ["127", "0", "0", "1"],
+            "port": "8090",
+            "path": ["impact-behavior"]
+          },
+          "description": "Tests improved INR status (in range) with moderate Vitamin K consumption"
+        },
+        "response": []
+      },
+      {
+        "name": "Health Check",
+        "request": {
+          "method": "GET",
+          "header": [],
+          "url": {
+            "raw": "http://127.0.0.1:8090/",
+            "protocol": "http",
+            "host": ["127", "0", "0", "1"],
+            "port": "8090",
+            "path": [""]
+          },
+          "description": "Basic health check endpoint"
+        },
+        "response": []
+      }
+    ],
+    "variable": [
+      {
+        "key": "base_url",
+        "value": "http://127.0.0.1:8090",
+        "type": "string"
+      }
+    ]
+  }
